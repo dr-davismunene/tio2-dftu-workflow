@@ -1,6 +1,7 @@
 # TiO2 DFT+U Workflow
 
 [![tests](https://github.com/dr-davismunene/tio2-dftu-workflow/actions/workflows/tests.yml/badge.svg)](https://github.com/dr-davismunene/tio2-dftu-workflow/actions/workflows/tests.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24863519.svg)](https://doi.org/10.5281/zenodo.24863519)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 ![Lint: ruff](https://img.shields.io/badge/lint-ruff-informational)
