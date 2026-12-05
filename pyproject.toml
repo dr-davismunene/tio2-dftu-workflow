@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tio2-dftu-workflow"
+version = "1.0.0"
+description = "DFT+U workflow tools for doped anatase TiO2: structures, inputs, U selection and Tauc analysis"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Davis Munene", email = "davismunene02@gmail.com" }]
+requires-python = ">=3.10"
+keywords = ["dft", "dft-plus-u", "tio2", "photocatalysis", "quantum-espresso", "materials-science"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "matplotlib>=3.7", "ruff>=0.4"]
+
+[project.urls]
+Homepage = "https://github.com/dr-davismunene/tio2-dftu-workflow"
+Author = "https://dr-davismunene.github.io"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["dftu"]
